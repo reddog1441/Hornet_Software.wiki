@@ -1,0 +1,1 @@
+http://dev.ardupilot.com/wiki/building-the-code/buildin-mission-planner/
