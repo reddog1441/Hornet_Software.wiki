@@ -1,0 +1,1 @@
+Difrent joysticks can generate difrent kinds of instances, to fix this the instances are created once and then update, this ensures that 2 instances are directly comparable. to facilitate this the montor has 2 solid instances that are updates, the current and past ones siwch ever iteration to prevent a clone being needed
