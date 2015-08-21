@@ -1,3 +1,14 @@
+1. Install intelij
+2. Pull the repository
+3. Creat a new project at the repository location
+4. Add libraries
+
+4a open the settings panel Ctrl+Alt+sHIFT+s
+4B go to libraries
+4C add everything in the lib folder
+
+
+IGNORE ALL THIS
 XBee
 Must include following libs
 txtx-2.2
