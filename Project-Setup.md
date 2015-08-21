@@ -1,16 +1,19 @@
 1. Install intelij
 2. Pull the repository
-3. Creat a new project at the repository location
+3. Create a new project at the repository location
 4. Add libraries
 
-4a open the settings panel Ctrl+Alt+sHIFT+s.
+4a open the settings panel Ctrl+Alt+Shift+S.
 
 4B go to libraries.
+
 4C add everything in the lib folder except the native folder.
-In the native folder navage down the tree to windows then either 32 or 64 depending on your computer, and the file in that folder(NOTE: if youdont do this it will strill build but it will throw an exception).
+
+4D In the native folder navigate down the tree to windows then either 32 or 64 depending on your computer, and the file in that folder(NOTE: if you don't do this it will still build but it will throw an exception).
 
 
 IGNORE ALL THIS
+
 XBee
 Must include following libs
 txtx-2.2
