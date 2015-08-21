@@ -9,7 +9,7 @@
 
 4C add everything in the lib folder except the native folder.
 
-4D In the native folder navigate down the tree to windows then either 32 or 64 depending on your computer, and the file in that folder(NOTE: if you don't do this it will still build but it will throw an exception).
+4D In the native folder navigate down the tree to windows then either 32 or 64 depending on your computer, add the file in that folder(NOTE: if you don't do this it will still build but it will throw an exception).
 
 
 IGNORE ALL THIS
