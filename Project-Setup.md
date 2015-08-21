@@ -4,6 +4,7 @@
 4. Add libraries
 
 4a open the settings panel Ctrl+Alt+sHIFT+s.
+
 4B go to libraries.
 4C add everything in the lib folder except the native folder.
 In the native folder navage down the tree to windows then either 32 or 64 depending on your computer, and the file in that folder(NOTE: if youdont do this it will strill build but it will throw an exception).
